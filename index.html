@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TarimHub - Qishloq xo'jaligi jihozlari va yechimlari</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">
+                <i class="fas fa-tractor me-2"></i>TarimHub
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#bosh-sahifa">Bosh sahifa</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Mahsulotlar
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#qishloq-xojaligi-uskunalar">Qishloq xo'jaligi uskunalari</a></li>
+                            <li><a class="dropdown-item" href="#traktorlar">Traktorlar</a></li>
+                            <li><a class="dropdown-item" href="#ekish-mashinalari">Ekish mashinalari</a></li>
+                            <li><a class="dropdown-item" href="#qishloq-xojaligi-dorilash">Qishloq xo'jaligi dorilash</a></li>
+                            <li><a class="dropdown-item" href="#sera">Sera tizimlari</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#biz-haqimizda">Biz haqimizda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#aloqa">Aloqa</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="bosh-sahifa" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6">
+                    <div class="hero-content">
+                        <h1 class="display-4 fw-bold text-white mb-4">
+                            Zamonaviy qishloq xo'jaligining texnologiya markazi
+                        </h1>
+                        <p class="lead text-white mb-4">
+                            Traktorlar, ekish mashinalari, qishloq xo'jaligi dorilash jihozlari, sera tizimlari va boshqalar. 
+                            Qishloq xo'jaligi ishlaringizni osonlashtiradigan eng sifatli jihozlar bu yerda!
+                        </p>
+                        <div class="d-flex gap-3">
+                            <button class="btn btn-warning btn-lg fw-bold">
+                                <i class="fas fa-shopping-cart me-2"></i>Xarid qilishni boshlash
+                            </button>
+                            <button class="btn btn-outline-light btn-lg">
+                                <i class="fas fa-phone me-2"></i>Aloqaga chiqish
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image text-center">
+                        <img src="images/ana.webp" 
+                             alt="Zamonaviy qishloq xo'jaligi" 
+                             class="img-fluid rounded-3 shadow-lg">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-3">
+                    <div class="feature-card text-center p-4">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-truck fa-3x text-success"></i>
+                        </div>
+                        <h5>Tez yetkazish</h5>
+                        <p class="text-muted">Buyurtmalaringiz eng qisqa vaqtda eshigizda</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="feature-card text-center p-4">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-shield-alt fa-3x text-success"></i>
+                        </div>
+                        <h5>Kafolat</h5>
+                        <p class="text-muted">Barcha mahsulotlarimiz kafolatli</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="feature-card text-center p-4">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-headset fa-3x text-success"></i>
+                        </div>
+                        <h5>24/7 Qo'llab-quvvatlash</h5>
+                        <p class="text-muted">Texnik yordam har doim yoningizda</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="feature-card text-center p-4">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-award fa-3x text-success"></i>
+                        </div>
+                        <h5>Sifat</h5>
+                        <p class="text-muted">Eng sifatli qishloq xo'jaligi jihozlari</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Qishloq xo'jaligi kategoriyalari</h2>
+                <p class="lead text-muted">Qishloq xo'jaligi ishlaringiz uchun kerakli hamma narsa</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Traktorlar -->
+                <div class="col-lg-4 col-md-6" id="traktorlar">
+                    <div class="product-card card h-100 shadow-sm">
+                        <div class="product-image-container">
+                            <img src="images/traktor.webp" 
+                                 alt="Traktor" 
+                                 class="product-image img-fluid">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <div class="product-icon mb-3">
+                                <i class="fas fa-tractor fa-4x text-success"></i>
+                            </div>
+                            <h3 class="card-title fw-bold">Traktorlar</h3>
+                            <p class="card-text text-muted">
+                                Kuchli va samarali traktor modellari. 
+                                Kichik fermer xo'jaliklaridan katta ekinlarga mos imkoniyatlar.
+                            </p>
+                            <ul class="list-unstyled text-start mb-4">
+                                <li><i class="fas fa-check text-success me-2"></i>Yangi va ikkinchi qo'l imkoniyatlar</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Xilma-xil quvvat oralig'i</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Barcha brendlar</li>
+                            </ul>
+                            <button class="btn btn-success">Ko'rish</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ekish Mashinalari -->
+                <div class="col-lg-4 col-md-6" id="ekish-mashinalari">
+                    <div class="product-card card h-100 shadow-sm">
+                        <div class="product-image-container">
+                            <img src="images/ekim.jpg" 
+                                 alt="Ekish mashinasi" 
+                                 class="product-image img-fluid">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <div class="product-icon mb-3">
+                                <i class="fas fa-seedling fa-4x text-success"></i>
+                            </div>
+                            <h3 class="card-title fw-bold">Ekish mashinalari</h3>
+                            <p class="card-text text-muted">
+                                Zamonaviy ekish mashinalari bilan samarali qishloq xo'jaligi. 
+                                Aniq va tez ekish uchun ideal yechimlar.
+                            </p>
+                            <ul class="list-unstyled text-start mb-4">
+                                <li><i class="fas fa-check text-success me-2"></i>Pnevmatik va mexanik imkoniyatlar</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Xilma-xil qator sonlari</li>
+                                <li><i class="fas fa-check text-success me-2"></i>GPS xususiyatli modellar</li>
+                            </ul>
+                            <button class="btn btn-success">Ko'rish</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Qishloq Xojaligi Dorilash -->
+                <div class="col-lg-4 col-md-6" id="qishloq-xojaligi-dorilash">
+                    <div class="product-card card h-100 shadow-sm">
+                        <div class="product-image-container">
+                            <img src="images/qishloq_xojalig.jpg" 
+                                 alt="Qishloq xo'jaligi dorilash" 
+                                 class="product-image img-fluid">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <div class="product-icon mb-3">
+                                <i class="fas fa-spray-can fa-4x text-success"></i>
+                            </div>
+                            <h3 class="card-title fw-bold">Qishloq xo'jaligi dorilash</h3>
+                            <p class="card-text text-muted">
+                                Professional dorilash jihozlari. 
+                                O'simliklarni himoya qilish va o'g'itlash uchun zamonaviy yechimlar.
+                            </p>
+                            <ul class="list-unstyled text-start mb-4">
+                                <li><i class="fas fa-check text-success me-2"></i>Orqa va traktor purkagichlari</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Drone dorilash tizimlari</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Avtomatik dozalash</li>
+                            </ul>
+                            <button class="btn btn-success">Ko'rish</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sera Tizimlari -->
+                <div class="col-lg-4 col-md-6" id="sera">
+                    <div class="product-card card h-100 shadow-sm">
+                        <div class="product-image-container">
+                            <img src="images/sera.jpg" 
+                                 alt="Sera tizimlari" 
+                                 class="product-image img-fluid">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <div class="product-icon mb-3">
+                                <i class="fas fa-home fa-4x text-success"></i>
+                            </div>
+                            <h3 class="card-title fw-bold">Sera tizimlari</h3>
+                            <p class="card-text text-muted">
+                                Zamonaviy sera yechimlari. 
+                                Yil davomida ishlab chiqarish uchun avtomatik tizimlar.
+                            </p>
+                            <ul class="list-unstyled text-start mb-4">
+                                <li><i class="fas fa-check text-success me-2"></i>Avtomatik iqlimlashtirish</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Sug'orish tizimlari</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Isitish va sovitish</li>
+                            </ul>
+                            <button class="btn btn-success">Ko'rish</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Qishloq Xojaligi Uskunalari -->
+                <div class="col-lg-4 col-md-6" id="qishloq-xojaligi-uskunalar">
+                    <div class="product-card card h-100 shadow-sm">
+                        <div class="product-image-container">
+                            <img src="images/tarim_ekipmanlari.jpg" 
+                                 alt="Qishloq xo'jaligi uskunalari" 
+                                 class="product-image img-fluid">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <div class="product-icon mb-3">
+                                <i class="fas fa-tools fa-4x text-success"></i>
+                            </div>
+                            <h3 class="card-title fw-bold">Qishloq xo'jaligi uskunalari</h3>
+                            <p class="card-text text-muted">
+                                An'anaviy va zamonaviy qishloq xo'jaligi asboblari. 
+                                Har xil qishloq xo'jaligi ishlari uchun zarur jihozlar.
+                            </p>
+                            <ul class="list-unstyled text-start mb-4">
+                                <li><i class="fas fa-check text-success me-2"></i>Qo'l asboblari</li>
+                                <li><i class="fas fa-check text-success me-2"></i>O'rim mashinalari</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Hosil yig'ish mashinalari</li>
+                            </ul>
+                            <button class="btn btn-success">Ko'rish</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sug'orish tizimlari -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="product-card card h-100 shadow-sm">
+                        <div class="product-image-container">
+                            <img src="images/yagmurlama_sulama.webp" 
+                                 alt="Sug'orish tizimlari" 
+                                 class="product-image img-fluid">
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <div class="product-icon mb-3">
+                                <i class="fas fa-tint fa-4x text-success"></i>
+                            </div>
+                            <h3 class="card-title fw-bold">Sug'orish tizimlari</h3>
+                            <p class="card-text text-muted">
+                                Samarali suvdan foydalanish uchun zamonaviy sug'orish yechimlari. 
+                                Tomchi va sprinkler tizimlar.
+                            </p>
+                            <ul class="list-unstyled text-start mb-4">
+                                <li><i class="fas fa-check text-success me-2"></i>Tomchi sug'orish</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Sprinkler tizimlar</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Avtomatik boshqaruv</li>
+                            </ul>
+                            <button class="btn btn-success">Ko'rish</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="biz-haqimizda" class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="about-content">
+                        <h2 class="display-5 fw-bold mb-4">Biz haqimizda</h2>
+                        <p class="lead mb-4">
+                            Biz zamonaviy va foydali internet xizmatlarini yaratishga ixtisoslashgan jamoamiz. Maqsadimiz — foydalanuvchilar uchun qulay, tezkor va ishonchli onlayn platformalarni ishlab chiqish hamda ularni rivojlantirishdir.
+                        </p>
+                        <p class="mb-4">
+                            Har bir loyiha ehtiyotkorlik bilan rejalashtiriladi va zamonaviy texnologiyalar asosida amalga oshiriladi. Ushbu loyiha ham foydalanuvchilarga qulay xizmat ko'rsatish va bozorda samarali ishlashi uchun yaratilgan.
+                        </p>
+                        <p class="mb-4">
+                            Platforma soddaligi, tez ishlashi va foydalanish qulayligi bilan ajralib turadi. Kelajakda uni yanada rivojlantirish, yangi funksiyalar qo'shish va xizmat sifatini oshirish uchun katta imkoniyatlar mavjud.
+                        </p>
+                        <p class="mb-4">
+                            Agar siz ushbu loyihani sotib olish yoki hamkorlik qilish bo'yicha qiziqsangiz, biz bilan bog'lanishingiz mumkin.
+                        </p>
+                        
+                        <div class="contact-info-box bg-white p-4 rounded-3 shadow-sm">
+                            <h4 class="fw-bold mb-3 text-success">Aloqa uchun:</h4>
+                            <div class="contact-item mb-3">
+                                <div class="d-flex align-items-center">
+                                    <i class="fas fa-envelope fa-2x text-success me-3"></i>
+                                    <div>
+                                        <h6 class="mb-0 fw-semibold">Email</h6>
+                                        <a href="mailto:cmbarut@gmail.com" class="text-decoration-none">cmbarut@gmail.com</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="d-flex align-items-center">
+                                    <i class="fas fa-phone fa-2x text-success me-3"></i>
+                                    <div>
+                                        <h6 class="mb-0 fw-semibold">Telefon</h6>
+                                        <a href="tel:+998904797026" class="text-decoration-none">+998 90 479 70 26</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="about-image">
+                        <img src="https://picsum.photos/seed/aboutus/600/500.jpg" 
+                             alt="Biz haqimizda" 
+                             class="img-fluid rounded-3 shadow-lg">
+                        <div class="about-stats mt-4">
+                            <div class="row g-3">
+                                <div class="col-6">
+                                    <div class="stat-card bg-success text-white p-3 rounded-3 text-center">
+                                        <h3 class="fw-bold mb-1">15+</h3>
+                                        <p class="mb-0 small">Yillik tajriba</p>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="stat-card bg-success text-white p-3 rounded-3 text-center">
+                                        <h3 class="fw-bold mb-1">100+</h3>
+                                        <p class="mb-0 small">Muvaffaqiyatli loyiha</p>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="stat-card bg-success text-white p-3 rounded-3 text-center">
+                                        <h3 class="fw-bold mb-1">24/7</h3>
+                                        <p class="mb-0 small">Qo'llab-quvvatlash</p>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="stat-card bg-success text-white p-3 rounded-3 text-center">
+                                        <h3 class="fw-bold mb-1">100%</h3>
+                                        <p class="mb-0 small">Mijozlar mamnuniyati</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="py-5 bg-success text-white">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-md-3 mb-4">
+                    <div class="stat-item">
+                        <h2 class="display-4 fw-bold">10,000+</h2>
+                        <p>Mamnun mijoz</p>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <div class="stat-item">
+                        <h2 class="display-4 fw-bold">500+</h2>
+                        <p>Mahsulot turlari</p>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <div class="stat-item">
+                        <h2 class="display-4 fw-bold">15+</h2>
+                        <p>Yillik tajriba</p>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <div class="stat-item">
+                        <h2 class="display-4 fw-bold">24/7</h2>
+                        <p>Texnik yordam</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="aloqa" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Aloqaga chiqing</h2>
+                <p class="lead text-muted">Qishloq xo'jaligi jihozlari haqida mutaxassis yordamini oling</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="contact-info">
+                        <div class="contact-item mb-4">
+                            <div class="d-flex align-items-center">
+                                <div class="contact-icon me-3">
+                                    <i class="fas fa-phone-alt fa-2x text-success"></i>
+                                </div>
+                                <div>
+                                    <h5 class="fw-bold">Telefon</h5>
+                                    <p class="mb-0">+998 90 479 70 26</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item mb-4">
+                            <div class="d-flex align-items-center">
+                                <div class="contact-icon me-3">
+                                    <i class="fas fa-envelope fa-2x text-success"></i>
+                                </div>
+                                <div>
+                                    <h5 class="fw-bold">E-pochta</h5>
+                                    <p class="mb-0">cmbarut@gmail.com</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item mb-4">
+                            <div class="d-flex align-items-center">
+                                <div class="contact-icon me-3">
+                                    <i class="fas fa-map-marker-alt fa-2x text-success"></i>
+                                </div>
+                                <div>
+                                    <h5 class="fw-bold">Manzil</h5>
+                                    <p class="mb-0">Samarkand, O'zbekiston</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-item mb-4">
+                            <div class="d-flex align-items-center">
+                                <div class="contact-icon me-3">
+                                    <i class="fas fa-clock fa-2x text-success"></i>
+                                </div>
+                                <div>
+                                    <h5 class="fw-bold">Ish vaqti</h5>
+                                    <p class="mb-0">Dushanba - Juma: 9:00 - 18:00<br>Shanba: 9:00 - 15:00</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="contact-form">
+                        <form>
+                            <div class="mb-3">
+                                <input type="text" class="form-control" placeholder="Ismingiz familiyangiz">
+                            </div>
+                            <div class="mb-3">
+                                <input type="email" class="form-control" placeholder="E-pochta manzilingiz">
+                            </div>
+                            <div class="mb-3">
+                                <input type="tel" class="form-control" placeholder="Telefon raqamingiz">
+                            </div>
+                            <div class="mb-3">
+                                <select class="form-control">
+                                    <option value="">Mavzu tanlang</option>
+                                    <option value="tractor">Traktorlar haqida</option>
+                                    <option value="seeding">Ekish mashinalari haqida</option>
+                                    <option value="spraying">Qishloq xo'jaligi dorilash haqida</option>
+                                    <option value="greenhouse">Sera tizimlari haqida</option>
+                                    <option value="tools">Qishloq xo'jaligi uskunalari haqida</option>
+                                    <option value="irrigation">Sug'orish tizimlari haqida</option>
+                                    <option value="other">Boshqa savollar</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <textarea class="form-control" rows="4" placeholder="Xabaringiz"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-success btn-lg w-100">
+                                <i class="fas fa-paper-plane me-2"></i>Yuborish
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Map Section -->
+            <div class="row mt-5">
+                <div class="col-12">
+                    <div class="map-container">
+                        <h3 class="text-center mb-4 fw-bold">Bizning manzilimiz</h3>
+                        <div class="map-placeholder bg-light rounded-3 p-5 text-center">
+                            <i class="fas fa-map-marked-alt fa-4x text-success mb-3"></i>
+                            <h4 class="mb-3">Xarita</h4>
+                            <p class="text-muted">Toshkent, O'zbekiston</p>
+                            <button class="btn btn-outline-success">
+                                <i class="fas fa-directions me-2"></i>Yo'nalishni ochish
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>TarimHub</h5>
+                    <p>Zamonaviy qishloq xo'jaligining texnologiya markazi</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="social-links">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram fa-lg"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-youtube fa-lg"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-3">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2024 TarimHub. Barcha huquqlar himoyalangan.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
